@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PracticeAndRevision.Advanced_Multithreading.AutoResetEvent
+namespace PracticeAndRevision.Advanced_Multithreading.Monitors
 {
     public class Driver
     {

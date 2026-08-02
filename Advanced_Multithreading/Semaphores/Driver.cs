@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PracticeAndRevision.Advanced_Multithreading.Semaphore
+namespace PracticeAndRevision.Advanced_Multithreading.Semaphores
 {
     public class Driver
     {

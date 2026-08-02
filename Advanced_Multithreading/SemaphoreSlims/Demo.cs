@@ -4,11 +4,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PracticeAndRevision.Advanced_Multithreading.Semaphore
+namespace PracticeAndRevision.Advanced_Multithreading.SemaphoreSlims
 {
     public class Demo
     {
-        private readonly Semaphore semaphore = new Semaphore(2, 2);
+        private readonly SemaphoreSlim semaphore = new SemaphoreSlim(2);
 
         public void Execute()
         {
@@ -18,15 +18,13 @@ namespace PracticeAndRevision.Advanced_Multithreading.Semaphore
             }
         }
 
-        public void Work(object id)
+        private void Work(object id)
         {
-            semaphore.WaitOne();
+            semaphore.Wait();
 
-            Console.WriteLine($"Thread {id} Entered");
+            Console.WriteLine($"Processing {id}");
 
             Thread.Sleep(2000);
-
-            Console.WriteLine($"Thread {id} Leaving");
 
             semaphore.Release();
         }

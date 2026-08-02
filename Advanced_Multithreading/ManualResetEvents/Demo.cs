@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PracticeAndRevision.Advanced_Multithreading.ManualResetEvent
+namespace PracticeAndRevision.Advanced_Multithreading.ManualResetEvents
 {
     public class Demo
     {

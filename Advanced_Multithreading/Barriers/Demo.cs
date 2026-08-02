@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PracticeAndRevision.Advanced_Multithreading.Barrier
+namespace PracticeAndRevision.Advanced_Multithreading.Barriers
 {
     public class Demo
     {

@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Threading;
 
-namespace PracticeAndRevision.Advanced_Multithreading.Monitor
+namespace PracticeAndRevision.Advanced_Multithreading.Monitors
 {
     public class Counter
     {

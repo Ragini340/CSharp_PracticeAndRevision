@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PracticeAndRevision.Advanced_Multithreading.Mutex
+namespace PracticeAndRevision.Advanced_Multithreading.Mutex_POC
 {
     public class Demo
     {

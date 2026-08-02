@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PracticeAndRevision.Advanced_Multithreading.ReaderWriterLockSlim
+namespace PracticeAndRevision.Advanced_Multithreading.CountdownEvents
 {
     public class Driver
     {
