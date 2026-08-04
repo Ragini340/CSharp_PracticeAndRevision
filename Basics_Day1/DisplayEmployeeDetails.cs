@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PracticeAndRevision.Day1
+namespace PracticeAndRevision.Basics_Day1
 {
     public class DisplayEmployeeDetails
     {

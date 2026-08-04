@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PracticeAndRevision.Operators_And_TypeConversion.ConditionalStatements_And_LogicalOperators
+namespace PracticeAndRevision.ConditionalStatements_And_LogicalOperators
 {
     public class LeftShiftDemo
     {

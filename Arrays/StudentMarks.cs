@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PracticeAndRevision.Array
+namespace PracticeAndRevision.Arrays
 {
     /*
      Time Complexity  : O(n)
