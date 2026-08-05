@@ -1,0 +1,33 @@
+﻿# C# Programming Practice 
+
+A comprehensive collection of C# programs ranging from beginner to advanced concepts. The repository is organized topic-wise, making it suitable for learning, interview preparation, and real-world .NET development.
+
+## Features
+
+- Beginner to Advanced
+- Object-Oriented Programming
+- SOLID Principles
+- Design Patterns
+- Collections & LINQ
+- Delegates & Events
+- Exception Handling
+- Multithreading
+- Async/Await
+- File Handling
+- Serialization
+- Dependency Injection
+- Authentication & Authorization
+- Clean Architecture
+- Microservices
+- Enterprise Project Scenarios
+
+## Coding Standards
+
+All programs follow a consistent coding style:
+
+- Main() contains only method calls.
+- Business logic is separated into dedicated classes.
+- Meaningful class and method names.
+- Beginner-friendly code.
+- Interview-oriented examples.
+- Real-world scenarios wherever applicable.
